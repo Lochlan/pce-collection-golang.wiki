@@ -1,3 +1,5 @@
+Useful links when learning Go to build web applications.
+
 # tutorials
 
 2d arrays

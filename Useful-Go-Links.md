@@ -13,6 +13,9 @@ https://github.com/golang/go/wiki/Range
 regexes
 https://gobyexample.com/regular-expressions
 
+Writing Web Applications
+https://golang.org/doc/articles/wiki/
+
 ## dbs
 
 database/sql tutorial

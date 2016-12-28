@@ -1,3 +1,5 @@
+# tutorials
+
 2d arrays
 https://www.dotnetperls.com/2d-go
 
@@ -25,6 +27,10 @@ sqlite3 Database Example - Basic Usage https://siongui.github.io/2016/01/09/go-s
 
 Practical Persistence in Go: Organising Database Access http://www.alexedwards.net/blog/organising-database-access
 
+# stack overflow
+
+How can I open files using relative paths in Go?
+http://stackoverflow.com/questions/17071286/how-can-i-open-files-using-relative-paths-in-go
 
 # considered harmful
 
